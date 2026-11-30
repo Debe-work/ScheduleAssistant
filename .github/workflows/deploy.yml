@@ -31,7 +31,7 @@ jobs:
           VITE_WORKER_BASE_URL: ${{ secrets.VITE_WORKER_BASE_URL }}
         run: yarn build
 
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
 
